@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styles
+ *
+ * Here you can add any custom CSS rules that apply across your entire
+ * application. For example, you might tweak the font family, set up a
+ * common transition for the timer bar, or define custom classes for
+ * progress indicators. Tailwind’s utility classes should handle most of
+ * your styling needs, but this file is available for anything that
+ * doesn’t fit neatly into a utility class.
+ */
+
+body {
+  @apply bg-gray-50 text-gray-800;
+}
+
+/* Basic transition for the countdown progress bar */
+.transition-width {
+  transition-property: width;
+  transition-duration: 0.2s;
+  transition-timing-function: linear;
+}
